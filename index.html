@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Чорний Лис — барбершоп у Львові</title>
+<meta name="claude:search" content="Демо-сайт барбершопу «Чорний Лис» у Львові: темно-зелений дизайн із латунними акцентами, анімована барберська палиця, послуги з цінами, майстри, галерея, відгуки, години роботи, кнопка запису. Приклад сайту-візитки для малого бізнесу.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Manrope:wght@400;500;700&display=swap">
+<style>
+:root{--bg:#0f2a24;--bg2:#143730;--ink:#f2ead8;--mut:#9fb3a9;--gold:#d4a85a;--red:#b8352f;--line:rgba(212,168,90,.28);
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px)}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f4efe3;--bg2:#e9e2d0;--ink:#12302a;--mut:#5b6f66;--gold:#9a6f1f;--line:rgba(154,111,31,.35)}}
+:root[data-theme="light"]{--bg:#f4efe3;--bg2:#e9e2d0;--ink:#12302a;--mut:#5b6f66;--gold:#9a6f1f;--line:rgba(154,111,31,.35)}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))}
+.wrap{max-width:680px;margin:0 auto;padding:0 22px}
+.hero{position:relative;padding:46px 0 40px;background:radial-gradient(120% 80% at 80% 0,var(--bg2),transparent 70%);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1fr 64px;gap:22px;align-items:center}
+.since{color:var(--gold);font-size:14px;letter-spacing:.04em;margin:0 0 12px}
+h1{font:900 clamp(46px,14vw,86px)/.92 "Playfair Display",Georgia,serif;margin:0 0 18px}
+.hero p.lead{margin:0 0 26px;color:var(--mut);max-width:34ch;font-size:17px}
+.pole{width:54px;height:250px;border-radius:27px;border:3px solid var(--gold);justify-self:center;background:repeating-linear-gradient(135deg,var(--red) 0 16px,#f6f1e4 16px 32px,#27538f 32px 48px,#f6f1e4 48px 64px);background-size:100% 90px;animation:spin 3s linear infinite;box-shadow:inset -10px 0 14px rgba(0,0,0,.25),inset 8px 0 10px rgba(255,255,255,.25)}
+@keyframes spin{to{background-position:0 90px}}
+@media (prefers-reduced-motion:reduce){.pole{animation:none}}
+.btn{display:inline-block;padding:15px 26px;border-radius:999px;font-weight:700;text-decoration:none;background:var(--gold);color:#12201c}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line);margin-left:8px}
+.btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+section{padding:40px 0}
+h2{font:700 34px/1.1 "Playfair Display",Georgia,serif;margin:0 0 6px}
+.sub{color:var(--mut);margin:0 0 22px}
+.svc{display:grid;gap:12px}
+.s{display:grid;grid-template-columns:44px 1fr auto;gap:14px;align-items:center;padding:16px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(160deg,var(--bg2),transparent)}
+.s svg{width:44px;height:44px;stroke:var(--gold);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.s b{display:block;font-size:17px}.s small{color:var(--mut)}
+.s .p{font:700 22px "Playfair Display",serif;color:var(--gold)}
+.team{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.m{text-align:center}
+.m i{display:block;aspect-ratio:3/4;border-radius:120px 120px 14px 14px;margin-bottom:10px;background:linear-gradient(170deg,var(--gold),var(--bg2) 75%)}
+.m:nth-child(2) i{background:linear-gradient(170deg,#6f8f84,var(--bg2) 75%)}
+.m:nth-child(3) i{background:linear-gradient(170deg,var(--red),var(--bg2) 75%)}
+.m b{display:block}.m small{color:var(--mut)}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.gal i{aspect-ratio:1;border-radius:12px;background:linear-gradient(135deg,var(--bg2),var(--line))}
+.gal i:nth-child(2){grid-row:span 2;aspect-ratio:auto;background:linear-gradient(200deg,var(--gold),var(--bg2))}
+.gal i:nth-child(5){background:linear-gradient(120deg,var(--red),var(--bg2))}
+blockquote{margin:0 0 14px;padding:18px 20px;border-left:3px solid var(--gold);background:var(--bg2);border-radius:0 14px 14px 0}
+blockquote footer{color:var(--mut);margin-top:8px;font-size:14px}
+.hrs{display:grid;grid-template-columns:auto 1fr;gap:8px 22px;margin:0}
+.hrs dt{color:var(--mut)}.hrs dd{margin:0;font-weight:500}
+.bar{position:fixed;left:0;right:0;bottom:0;padding:12px 18px calc(12px + env(safe-area-inset-bottom,0px));background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-top:1px solid var(--line);display:flex;gap:10px;justify-content:center}
+.bar .btn{flex:1;max-width:300px;text-align:center;margin:0}
+foot{display:block;padding:10px 0 30px;color:var(--mut);font-size:13px}
+</style>
+</head>
+<body>
+<div class="hero"><div class="wrap">
+<div>
+<p class="since">Львів, з 2019 року</p>
+<h1>Чорний Лис</h1>
+<p class="lead">Стрижки, борода і гоління небезпечною бритвою. Без черг, за записом.</p>
+<a class="btn" href="https://t.me/example">Записатися</a><a class="btn ghost" href="tel:+380000000000">Подзвонити</a>
+</div>
+<div class="pole" aria-hidden="true"></div>
+</div></div>
+
+<div class="wrap">
+<section>
+<h2>Послуги</h2><p class="sub">Ціни без доплат</p>
+<div class="svc">
+<div class="s"><svg viewBox="0 0 48 48"><circle cx="14" cy="34" r="6"/><circle cx="34" cy="34" r="6"/><path d="M18 30 40 8M30 30 8 8"/></svg><div><b>Чоловіча стрижка</b><small>45 хв, миття голови</small></div><span class="p">450</span></div>
+<div class="s"><svg viewBox="0 0 48 48"><path d="M10 18c0 14 6 22 14 22s14-8 14-22"/><path d="M16 26c4 3 12 3 16 0"/><path d="M12 12c4-4 20-4 24 0"/></svg><div><b>Борода</b><small>форма, контур, олія</small></div><span class="p">300</span></div>
+<div class="s"><svg viewBox="0 0 48 48"><path d="M6 30 34 6l8 8-28 24z"/><path d="M12 24l8 8"/></svg><div><b>Королівське гоління</b><small>гарячий рушник, бритва</small></div><span class="p">400</span></div>
+<div class="s"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="16"/><path d="M24 14v10l7 5"/></svg><div><b>Стрижка + борода</b><small>комплекс, 75 хв</small></div><span class="p">680</span></div>
+</div>
+<p class="sub" style="margin-top:12px">Ціни в гривнях</p>
+</section>
+
+<section>
+<h2>Майстри</h2><p class="sub">Записуйтесь до свого</p>
+<div class="team">
+<div class="m"><i></i><b>Андрій</b><small>старший барбер</small></div>
+<div class="m"><i></i><b>Максим</b><small>барбер</small></div>
+<div class="m"><i></i><b>Олег</b><small>барбер</small></div>
+</div>
+</section>
+
+<section>
+<h2>Роботи</h2><p class="sub">Тут будуть фото клієнтів</p>
+<div class="gal"><i></i><i></i><i></i><i></i><i></i></div>
+</section>
+
+<section>
+<h2>Відгуки</h2><p class="sub">&nbsp;</p>
+<blockquote>Найкраща стрижка за останні роки. Андрій все зробив точно, як я просив.<footer>Дмитро, постійний клієнт</footer></blockquote>
+<blockquote>Приємна атмосфера, кава в подарунок. Прийду ще.<footer>Віталій</footer></blockquote>
+</section>
+
+<section>
+<h2>Коли і де</h2><p class="sub">вул. Прикладна, 12, Львів</p>
+<dl class="hrs"><dt>Пн–Пт</dt><dd>10:00–21:00</dd><dt>Сб</dt><dd>10:00–19:00</dd><dt>Нд</dt><dd>11:00–17:00</dd></dl>
+</section>
+<foot>© Чорний Лис. Демо-сайт, дані вигадані.</foot>
+</div>
+<div class="bar"><a class="btn" href="https://t.me/example">Записатися</a><a class="btn ghost" href="tel:+380000000000">Подзвонити</a></div>
+</body>
+</html>
